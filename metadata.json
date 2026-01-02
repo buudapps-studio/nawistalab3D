@@ -1,0 +1,7 @@
+{
+  "name": "MedLab 3D Simulator",
+  "description": "An advanced medical laboratory simulation platform featuring 3D model visualization (GLB/GLTF) and an integrated Gemini AI medical expert for interactive learning and equipment guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
